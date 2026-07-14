@@ -29,15 +29,15 @@ function App() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-50 pb-16">
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
+    <div className="min-h-screen bg-slate-50 pb-[max(4rem,env(safe-area-inset-bottom))]">
+      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 pt-[env(safe-area-inset-top)] backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3 px-4 py-3">
-          <h1 className="text-lg font-bold text-slate-900">🚗 사내 공유차량 예약 시스템</h1>
+          <h1 className="text-base font-bold text-slate-900 sm:text-lg">🚗 사내 공유차량 예약 시스템</h1>
           <input
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder="차량번호 · 예약자명 검색"
-            className="ml-auto w-full max-w-xs rounded-lg border border-slate-300 px-3 py-1.5 text-sm sm:w-64"
+            className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm sm:ml-auto sm:w-64"
           />
         </div>
       </header>

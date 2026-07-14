@@ -74,19 +74,19 @@ export function ReservationTable({ reservations, vehicles, searchTerm }: Props) 
       </div>
 
       <div className="overflow-x-auto rounded-xl border border-slate-200">
-        <table className="min-w-full divide-y divide-slate-200 text-sm">
+        <table className="w-full min-w-[760px] divide-y divide-slate-200 text-sm">
           <thead className="bg-slate-50 text-slate-500">
             <tr>
-              <th className="px-3 py-2 text-left font-medium">예약번호</th>
-              <th className="px-3 py-2 text-left font-medium">차량번호</th>
-              <th className="px-3 py-2 text-left font-medium">예약자</th>
-              <th className="px-3 py-2 text-left font-medium">부서</th>
-              <th className="px-3 py-2 text-left font-medium">목적</th>
-              <th className="px-3 py-2 text-left font-medium">출발일시</th>
-              <th className="px-3 py-2 text-left font-medium">반납예정</th>
-              <th className="px-3 py-2 text-left font-medium">실제반납</th>
-              <th className="px-3 py-2 text-left font-medium">상태</th>
-              <th className="px-3 py-2 text-left font-medium">액션</th>
+              <th className="whitespace-nowrap px-3 py-2 text-left font-medium">예약번호</th>
+              <th className="whitespace-nowrap px-3 py-2 text-left font-medium">차량번호</th>
+              <th className="whitespace-nowrap px-3 py-2 text-left font-medium">예약자</th>
+              <th className="whitespace-nowrap px-3 py-2 text-left font-medium">부서</th>
+              <th className="whitespace-nowrap px-3 py-2 text-left font-medium">목적</th>
+              <th className="whitespace-nowrap px-3 py-2 text-left font-medium">출발일시</th>
+              <th className="whitespace-nowrap px-3 py-2 text-left font-medium">반납예정</th>
+              <th className="whitespace-nowrap px-3 py-2 text-left font-medium">실제반납</th>
+              <th className="whitespace-nowrap px-3 py-2 text-left font-medium">상태</th>
+              <th className="whitespace-nowrap px-3 py-2 text-left font-medium">액션</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100">
@@ -96,7 +96,7 @@ export function ReservationTable({ reservations, vehicles, searchTerm }: Props) 
                 <td className="px-3 py-2 whitespace-nowrap font-medium">{plateByVehicleId.get(r.vehicle_id) ?? '-'}</td>
                 <td className="px-3 py-2 whitespace-nowrap">{r.reserver_name}</td>
                 <td className="px-3 py-2 whitespace-nowrap">{r.department ?? '-'}</td>
-                <td className="px-3 py-2">{r.purpose ?? '-'}</td>
+                <td className="px-3 py-2 whitespace-nowrap">{r.purpose ?? '-'}</td>
                 <td className="px-3 py-2 whitespace-nowrap">{formatDateTime(r.start_at)}</td>
                 <td className="px-3 py-2 whitespace-nowrap">{formatDateTime(r.planned_end_at)}</td>
                 <td className="px-3 py-2 whitespace-nowrap">{formatDateTime(r.actual_end_at)}</td>
